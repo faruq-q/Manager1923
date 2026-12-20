@@ -1,4 +1,5 @@
 # Manager1923 - Battlefield 1
+# https://manager1923.wispbyte.org/
 ### **Manager1923 - Battlefield 1** Tool is for ___advanced Server Managements___, Server Browser, Live Playerlist, Player Statistics and more!!
 ___
 ### FAQ:
@@ -12,7 +13,7 @@ ___
 ## Why i am calling it _Advanced Server Management Tool_? 
 
 * ONLY KICK PERMISSION SYSTEM!!! _i will explain more detailed_
-* CHANGE ALL SERVER SETTINGS WITHOUT STARTING GAME!!!!!
+* CHANGE ALL SERVER SETTINGS WITHOUT STARTING GAME!
 * TEMPORARY ADMIN AND VIP SYSTEM!!!!!
 * PLATOON SEARCH AND BAN SYSTEM!!!!
 * More stabile and fast vBan system
@@ -42,7 +43,7 @@ ___
   - If you add Time-Limited in-game admin / vip, system is automatically removing admin / vip from in-game when time expires.
   - If you add Time-Limited in-system manager/admin/moderator, system is automatically change user role as to member when time expires.
 
-* Platoon Search system:
+* Platoon Search system: https://manager1923.wispbyte.org/platoons
   - Normally [Original platoon companion site](https://companion.battlefield.com/companion/) is not allowing page system.
   - But you can search and inspect more platoons page by page with Manager1923 Battlefield 1 tool. Also you can ban / vBan platoons and platoon members.
 
