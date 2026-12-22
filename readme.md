@@ -10,6 +10,15 @@ ___
 
 ___
 
+## Operation Mode System is added.
+* After now, You can set your server mode to "Operation Mode".
+* You can choose your preset map rotation. (Original Battlefield 1 Rotations.)
+  - Original Battlefield 1 Rotations.
+  - All Maps Operation mode Rotation.
+  - Custom Operation Mode Rotation. (its work with "all maps" mode but when round finished, system automatically changing server map to your custom rotation map)
+
+___
+
 ## Why i am calling it _Advanced Server Management Tool_? 
 
 * ONLY KICK PERMISSION SYSTEM!!! _i will explain more detailed_
